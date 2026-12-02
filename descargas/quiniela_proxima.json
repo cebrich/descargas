@@ -1,23 +1,23 @@
 {
- "jornada": 26,
- "subtitulo": "Copa del Rey (M) | Primera División (M)",
- "cierre": "01/12/2026 20:00",
+ "jornada": 27,
+ "subtitulo": "Primera División (M) | Segunda División (M)",
+ "cierre": "05/12/2026 14:00",
  "partidos": [
-  "Real Sociedad (M) - Real Madrid (M)",
-  "Albacete (M) - Las Palmas (M)",
-  "FC Cartagena (M) - Elche (M)",
-  "CD Extremadura (M) - Betis (M)",
-  "CD Numancia (M) - Athletic Club (M)",
-  "Mirandés (M) - Leganés (M)",
-  "Almería (M) - Granada (M)",
-  "CF Rayo Majadahonda (M) - Mallorca (M)",
-  "Sestao RC (M) - Villarreal (M)",
-  "CD Atlético Paso (M) - Sevilla (M)",
-  "SD Amorebieta (M) - Osasuna (M)",
-  "R. Zaragoza (M) - Burgos (M)",
-  "CD Coria (M) - Málaga (M)",
-  "R Jaén CF (M) - Valencia (M)",
-  "Barcelona (M) - At. Madrid (M)"
+  "Racing Santander (M) - Deportivo (M)",
+  "Rayo Vallecano (M) - Levante (M)",
+  "Villarreal (M) - Real Sociedad (M)",
+  "Barcelona (M) - Celta (M)",
+  "Osasuna (M) - Elche (M)",
+  "Athletic Club (M) - Real Madrid (M)",
+  "Getafe (M) - Valencia (M)",
+  "At. Madrid (M) - Betis (M)",
+  "Burgos (M) - Cádiz (M)",
+  "Castellón (M) - Almería (M)",
+  "Ceuta (M) - Albacete (M)",
+  "Córdoba (M) - Las Palmas (M)",
+  "Sabadell (M) - Eibar (M)",
+  "Sporting (M) - Granada (M)",
+  "Sevilla (M) - Málaga (M)"
  ],
- "actualizado": "2026-11-29T08:40"
+ "actualizado": "2026-12-02T11:14"
 }
