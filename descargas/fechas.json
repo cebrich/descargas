@@ -296,14 +296,15 @@
  "S48_ListaPremios_Jueves": "20261126",
  "S48_ListaPremios_Sábado": "20261128",
  "S48_LotoTurf_Domingo_NotaPrensa": "20261129",
- "S48_QuiniGol_Domingo_NotaPrensa": "20261129",
  "S48_QuiniGol_Jornada26": "20261125",
- "S48_QuiniGol_Miércoles_NotaPrensa": "20261125",
  "S48_QuintuplePlus_Domingo_NotaPrensa": "20261129",
  "S48_QuintuplePlus_Jornada74": "20261129",
  "S49_BonoLoto_Lunes": "20261130",
  "S49_BonoLoto_Martes": "20261201",
+ "S49_BonoLoto_Miércoles": "20261202",
  "S49_EuroDreams_Lunes": "20261130",
  "S49_EuroMillones_Martes": "20261201",
- "S49_LaPrimitiva_Lunes": "20261130"
+ "S49_LaPrimitiva_Lunes": "20261130",
+ "S49_QuiniGol_Jornada28": "20261202",
+ "S49_QuiniGol_Miércoles_NotaPrensa": "20261202"
 }
