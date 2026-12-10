@@ -1,23 +1,23 @@
 {
- "jornada": 27,
- "subtitulo": "Primera División (M) | Segunda División (M)",
- "cierre": "05/12/2026 14:00",
+ "jornada": 29,
+ "subtitulo": "Primera División (M) | Primera División (F) | Segunda División (M)",
+ "cierre": "12/12/2026 14:00",
  "partidos": [
-  "Racing Santander (M) - Deportivo (M)",
-  "Rayo Vallecano (M) - Levante (M)",
-  "Villarreal (M) - Real Sociedad (M)",
-  "Barcelona (M) - Celta (M)",
-  "Osasuna (M) - Elche (M)",
-  "Athletic Club (M) - Real Madrid (M)",
-  "Getafe (M) - Valencia (M)",
-  "At. Madrid (M) - Betis (M)",
-  "Burgos (M) - Cádiz (M)",
-  "Castellón (M) - Almería (M)",
-  "Ceuta (M) - Albacete (M)",
-  "Córdoba (M) - Las Palmas (M)",
-  "Sabadell (M) - Eibar (M)",
-  "Sporting (M) - Granada (M)",
-  "Sevilla (M) - Málaga (M)"
+  "Levante (M) - Alavés (M)",
+  "Villarreal (M) - Rayo Vallecano (M)",
+  "Málaga (M) - Barcelona (M)",
+  "Betis (M) - Racing de Santander (M)",
+  "At. Madrid (M) - Valencia (M)",
+  "Deportivo (M) - Athletic Club (M)",
+  "Real Sociedad (M) - Getafe (M)",
+  "Granada (M) - Girona (M)",
+  "Córdoba (M) - Castellón (M)",
+  "Mallorca (M) - Burgos (M)",
+  "Valencia (F) - Barcelona (F)",
+  "Alavés (F) - Real Madrid (F)",
+  "Real Sociedad (F) - At. Madrid (F)",
+  "Espanyol (F) - Sevilla (F)",
+  "Real Madrid (M) - Osasuna (M)"
  ],
- "actualizado": "2026-12-02T11:14"
+ "actualizado": "2026-12-10T06:30"
 }
