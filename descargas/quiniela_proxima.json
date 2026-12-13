@@ -1,23 +1,23 @@
 {
- "jornada": 29,
- "subtitulo": "Primera División (M) | Primera División (F) | Segunda División (M)",
- "cierre": "12/12/2026 14:00",
+ "jornada": 30,
+ "subtitulo": "",
+ "cierre": "15/12/2026 21:00",
  "partidos": [
-  "Levante (M) - Alavés (M)",
-  "Villarreal (M) - Rayo Vallecano (M)",
-  "Málaga (M) - Barcelona (M)",
-  "Betis (M) - Racing de Santander (M)",
-  "At. Madrid (M) - Valencia (M)",
-  "Deportivo (M) - Athletic Club (M)",
-  "Real Sociedad (M) - Getafe (M)",
-  "Granada (M) - Girona (M)",
-  "Córdoba (M) - Castellón (M)",
-  "Mallorca (M) - Burgos (M)",
-  "Valencia (F) - Barcelona (F)",
-  "Alavés (F) - Real Madrid (F)",
-  "Real Sociedad (F) - At. Madrid (F)",
-  "Espanyol (F) - Sevilla (F)",
-  "Real Madrid (M) - Osasuna (M)"
+  "Antequera CF (M) - Villarreal (M)",
+  "R. Zaragoza (M) - Barcelona (M)",
+  "FC Cartagena (M) - Sevilla (M)",
+  "Castellón (M) - Albacete (M)",
+  "Arosa SC (M) - At. Madrid (M)",
+  "CF Rayo Majadahonda (M) - Osasuna (M)",
+  "Sant Andreu (M) - Valencia (M)",
+  "Mirandés (M) - Deportivo (M)",
+  "Cádiz (M) - Sporting (M)",
+  "Granada (M) - Athletic Club (M)",
+  "R. Ávila (M) - Real Madrid (M)",
+  "Panathinaikos (M) - Brighton (M)",
+  "Atalanta (M) - Mjallby (M)",
+  "Gent (M) - Brann (M)",
+  "Ajax (M) - Getafe (M)"
  ],
- "actualizado": "2026-12-10T06:30"
+ "actualizado": "2026-12-13T20:11"
 }

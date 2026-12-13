@@ -301,6 +301,7 @@
  "S50_BonoLoto_Lunes": "20261207",
  "S50_BonoLoto_Martes": "20261208",
  "S50_BonoLoto_Miércoles": "20261209",
+ "S50_BonoLoto_Sábado": "20261212",
  "S50_BonoLoto_Viernes": "20261211",
  "S50_EuroDreams_Jueves": "20261210",
  "S50_EuroDreams_Lunes": "20261207",
@@ -308,6 +309,7 @@
  "S50_EuroMillones_Viernes": "20261211",
  "S50_LaPrimitiva_Jueves": "20261210",
  "S50_LaPrimitiva_Lunes": "20261207",
+ "S50_LaPrimitiva_Sábado": "20261212",
  "S50_LaQuiniela_Jornada28": "20261209",
  "S50_LaQuiniela_Miércoles_NotaPrensa": "20261209",
  "S50_ListaPremios_Jueves": "20261210",
@@ -317,5 +319,5 @@
  "S50_QuiniGol_Jornada30": "20261209",
  "S50_QuiniGol_Miércoles_NotaPrensa": "20261209",
  "S50_QuintuplePlus_Jornada76": "20261208",
- "S50_QuintuplePlus_Martes_NotaPrensa": "20261208"
+ "S50_QuintuplePlus_Jornada77": "20261213"
 }
