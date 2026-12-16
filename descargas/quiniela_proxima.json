@@ -1,23 +1,23 @@
 {
- "jornada": 30,
- "subtitulo": "",
- "cierre": "15/12/2026 21:00",
+ "jornada": 31,
+ "subtitulo": "Primera División (M) | Segunda División (M)",
+ "cierre": "19/12/2026 14:00",
  "partidos": [
-  "Antequera CF (M) - Villarreal (M)",
-  "R. Zaragoza (M) - Barcelona (M)",
-  "FC Cartagena (M) - Sevilla (M)",
-  "Castellón (M) - Albacete (M)",
-  "Arosa SC (M) - At. Madrid (M)",
-  "CF Rayo Majadahonda (M) - Osasuna (M)",
-  "Sant Andreu (M) - Valencia (M)",
-  "Mirandés (M) - Deportivo (M)",
-  "Cádiz (M) - Sporting (M)",
-  "Granada (M) - Athletic Club (M)",
-  "R. Ávila (M) - Real Madrid (M)",
-  "Panathinaikos (M) - Brighton (M)",
-  "Atalanta (M) - Mjallby (M)",
-  "Gent (M) - Brann (M)",
-  "Ajax (M) - Getafe (M)"
+  "Sevilla (M) - Racing Santander (M)",
+  "Valencia (M) - Espanyol (M)",
+  "Osasuna (M) - Villarreal (M)",
+  "Barcelona (M) - Real Sociedad (M)",
+  "Rayo Vallecano (M) - Málaga (M)",
+  "Celta (M) - At. Madrid (M)",
+  "Alavés (M) - Elche (M)",
+  "Deportivo (M) - Real Madrid (M)",
+  "Burgos (M) - Girona (M)",
+  "Castellón (M) - Granada (M)",
+  "Ceuta (M) - Eibar (M)",
+  "Sabadell (M) - Las Palmas (M)",
+  "Sporting (M) - Leganés (M)",
+  "Tenerife (M) - R. Oviedo (M)",
+  "Athletic Club (M) - Betis (M)"
  ],
- "actualizado": "2026-12-13T20:11"
+ "actualizado": "2026-12-16T10:29"
 }
