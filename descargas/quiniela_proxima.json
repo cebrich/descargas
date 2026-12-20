@@ -1,23 +1,23 @@
 {
- "jornada": 31,
- "subtitulo": "Primera División (M) | Segunda División (M)",
- "cierre": "19/12/2026 14:00",
+ "jornada": 32,
+ "subtitulo": "",
+ "cierre": "26/12/2026 13:30",
  "partidos": [
-  "Sevilla (M) - Racing Santander (M)",
-  "Valencia (M) - Espanyol (M)",
-  "Osasuna (M) - Villarreal (M)",
-  "Barcelona (M) - Real Sociedad (M)",
-  "Rayo Vallecano (M) - Málaga (M)",
-  "Celta (M) - At. Madrid (M)",
-  "Alavés (M) - Elche (M)",
-  "Deportivo (M) - Real Madrid (M)",
-  "Burgos (M) - Girona (M)",
-  "Castellón (M) - Granada (M)",
-  "Ceuta (M) - Eibar (M)",
-  "Sabadell (M) - Las Palmas (M)",
-  "Sporting (M) - Leganés (M)",
-  "Tenerife (M) - R. Oviedo (M)",
-  "Athletic Club (M) - Betis (M)"
+  "Aston Villa (M) - Leeds (M)",
+  "Everton (M) - Sunderland (M)",
+  "Fulham (M) - Brighton (M)",
+  "Ipswich Town (M) - Brentford (M)",
+  "Tottenham (M) - Bournemouth (M)",
+  "Hull City (M) - Liverpool (M)",
+  "Newcastle (M) - Manchester City (M)",
+  "Coventry (M) - Chelsea (M)",
+  "Manchester United (M) - Nottingham Forest (M)",
+  "Celtic (M) - Motherwell (M)",
+  "Dundee (M) - St. Mirren (M)",
+  "Falkirk (M) - Dundee United (M)",
+  "St. Johnstone (M) - Aberdeen (M)",
+  "Kilmarnock (M) - Rangers (M)",
+  "Crystal Palace (M) - Arsenal (M)"
  ],
- "actualizado": "2026-12-16T10:29"
+ "actualizado": "2026-12-20T22:06"
 }
