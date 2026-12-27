@@ -1,23 +1,23 @@
 {
- "jornada": 32,
- "subtitulo": "",
- "cierre": "26/12/2026 13:30",
+ "jornada": 33,
+ "subtitulo": "Primera División (M) | Segunda División (M)",
+ "cierre": "02/01/2027 14:00",
  "partidos": [
-  "Aston Villa (M) - Leeds (M)",
-  "Everton (M) - Sunderland (M)",
-  "Fulham (M) - Brighton (M)",
-  "Ipswich Town (M) - Brentford (M)",
-  "Tottenham (M) - Bournemouth (M)",
-  "Hull City (M) - Liverpool (M)",
-  "Newcastle (M) - Manchester City (M)",
-  "Coventry (M) - Chelsea (M)",
-  "Manchester United (M) - Nottingham Forest (M)",
-  "Celtic (M) - Motherwell (M)",
-  "Dundee (M) - St. Mirren (M)",
-  "Falkirk (M) - Dundee United (M)",
-  "St. Johnstone (M) - Aberdeen (M)",
-  "Kilmarnock (M) - Rangers (M)",
-  "Crystal Palace (M) - Arsenal (M)"
+  "Rayo Vallecano (M) - At. Madrid (M)",
+  "Levante (M) - Valencia (M)",
+  "Real Sociedad (M) - Osasuna (M)",
+  "Villarreal (M) - Sevilla (M)",
+  "Real Madrid (M) - Getafe (M)",
+  "Málaga (M) - Elche (M)",
+  "Racing Santander (M) - Athletic Club (M)",
+  "Celta (M) - Deportivo (M)",
+  "Betis (M) - Alavés (M)",
+  "Girona (M) - Sabadell (M)",
+  "R. Valladolid (M) - Burgos (M)",
+  "Granada (M) - Almería (M)",
+  "Las Palmas (M) - Tenerife (M)",
+  "R. Oviedo (M) - Castellón (M)",
+  "Espanyol (M) - Barcelona (M)"
  ],
- "actualizado": "2026-12-20T22:06"
+ "actualizado": "2026-12-27T09:07"
 }
